@@ -1,0 +1,61 @@
+
+1. ¿Qué es React Native? (5 pts)
+React Native es un framework de desarrollo de código abierto creado por Meta. Su función principal es permitir la creación de aplicaciones móviles nativas para sistemas operativos como iOS y Android utilizando JavaScript y la biblioteca React. La ventaja técnica más significativa es que permite mantener una única base de código para múltiples plataformas, optimizando los ciclos de desarrollo sin perder el rendimiento nativo.
+
+
+2. ¿Qué es una aplicación móvil? (5 pts)
+Una aplicación móvil es un software diseñado específicamente para ser ejecutado en dispositivos móviles, tales como teléfonos inteligentes y tabletas. Estos programas aprovechan los recursos y el hardware del dispositivo para ofrecer funcionalidades concretas. Dos ejemplos de aplicaciones que utilizo regularmente son Instagram y la plataforma de monitoreo de macros para mis entrenamientos de fuerza.
+
+
+3. Tipos de aplicaciones móviles (10 pts) 
+
+Aplicaciones nativas:  Son aquellas desarrolladas de manera exclusiva para un sistema operativo particular, utilizando sus lenguajes oficiales (por ejemplo, Swift para iOS o Kotlin para Android). Ofrecen el máximo rendimiento y una integración profunda con los componentes de hardware del dispositivo.
+
+
+Aplicaciones híbridas:  Son desarrollos que combinan elementos web con contenedores nativos. Herramientas como React Native entran en esta categoría, permitiendo escribir el código una sola vez y compilarlo para distintas plataformas, logrando un equilibrio entre eficiencia de desarrollo y rendimiento.
+
+
+Aplicaciones web:  Son plataformas accesibles directamente desde el navegador del dispositivo móvil. Tienen un diseño responsivo que emula la interfaz de una aplicación tradicional, pero no requieren instalación local ni consumen almacenamiento en el dispositivo.
+
+
+¿Cuál es la diferencia principal entre ellas? 
+La diferencia fundamental reside en su arquitectura y método de ejecución. Las nativas garantizan el mejor rendimiento pero exigen desarrollo por plataforma; las híbridas optimizan el tiempo al compartir código base; y las web dependen enteramente del navegador, limitando su acceso a funciones de hardware avanzadas.
+
+4. Componentes básicos de React Native (10 pts) 
+
+
+View:  Actúa como el contenedor estructural base para la construcción de interfaces de usuario. Es fundamental para agrupar otros elementos, aplicar estilos y organizar el diseño general de la pantalla mediante Flexbox.
+
+
+Text:  Es el componente estricto y necesario para la renderización de cualquier elemento tipográfico. Toda cadena de caracteres dentro de la interfaz debe estar obligatoriamente encapsulada en este componente.
+
+
+Image:  Es el elemento encargado de integrar recursos gráficos y visuales dentro de la aplicación. Permite renderizar imágenes almacenadas de manera local en el directorio del proyecto o recursos consumidos mediante peticiones de red.
+
+
+TextInput:  Constituye el campo de entrada de datos interactivo. Este componente es el responsable de desplegar el teclado en pantalla y permitir al usuario la captura de información de texto.
+
+
+5. useState (10 pts) 
+
+
+¿Qué es useState?  Es un "hook" o función especializada de React que permite declarar e inicializar variables de estado local dentro de componentes funcionales.
+
+
+¿Para qué sirve?  Su propósito es almacenar y gestionar datos dinámicos a lo largo del ciclo de vida del componente. Cuando el valor de este estado muta, React identifica el cambio y desencadena un nuevo renderizado de la vista para actualizar la interfaz visual de forma automática.
+
+
+Escribe un ejemplo sencillo donde se utilice: 
+
+const [contadorVistas, setContadorVistas] = useState(0);
+
+6. Lógica en aplicaciones móviles (10 pts) 
+
+
+a) ¿Por qué es importante usar estados en una app?  Son fundamentales porque dotan a la aplicación de interactividad. Los estados gestionan la memoria a corto plazo de la interfaz, permitiendo que esta reaccione y se adapte en tiempo real a los eventos disparados por el usuario.
+
+
+b) ¿Qué pasaría si una app no tuviera estados dinámicos?  La interfaz sería completamente estática. El usuario se limitaría a visualizar el contenido inicial renderizado, sin ninguna posibilidad de modificar datos, interactuar con elementos lógicos o actualizar la información proyectada en pantalla.
+
+
+c) Menciona un ejemplo real donde usarías estados.  En el desarrollo de una aplicación orientada al levantamiento de pesas, emplearía un estado para registrar y modificar dinámicamente el progreso del usuario; por ejemplo, incrementando el conteo de repeticiones o ajustando los kilogramos en la barra tras cada serie.
